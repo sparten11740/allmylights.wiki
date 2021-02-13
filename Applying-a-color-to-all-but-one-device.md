@@ -1,4 +1,4 @@
-In this example a color is received as a property of an object via MQTT (e.g. `{ "color": "FF0020" }`, extracted from the object, and applied to all OpenRGB devices, but one. 
+In this example a color is received as property of an object via MQTT (e.g. `{ "color": "FF0020" }`, extracted from the object, and applied to all OpenRGB devices, but one. 
 
 Note the second transformation of the OpenRGB sink: `{ "Type": "Color" }`. It is a color transformation without further parameters. It converts an input string to a `Color` if possible, which is the required type when applying a color via the OpenRGB sink. In general, transformations on a sink are applied **before** the sink consumes a value.
 
