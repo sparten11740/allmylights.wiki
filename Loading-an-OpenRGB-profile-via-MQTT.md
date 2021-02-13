@@ -2,8 +2,6 @@ This example shows the configuration for a simple setup in which an OpenRGB prof
 via MQTT and no further mapping or transformation whatsoever is applied.
 
 ```json5
-
-
 // allmylightsrc.json
 
 {
