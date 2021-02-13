@@ -4,3 +4,4 @@ You can find a number of examples here, giving you an idea how to setup your `al
 
 - [Loading a profile](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile)
 - [Loading a profile mapped from a color](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-mapped-from-a-color)
+- [Applying a color to all but one device](https://github.com/sparten11740/allmylights/wiki/Applying-a-color-to-all-but-one-device)
