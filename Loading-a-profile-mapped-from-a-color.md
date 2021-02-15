@@ -3,8 +3,6 @@ In this example a color is received as a property of an object via MQTT (e.g. `{
 Note the mapping transformation in the `Transformations` property of the OpenRGB sink. It has 2 mapping expressions. The first one maps any string matching the regular expression `#?FFFFFF`, to the profile name `White.orp`. The second expression maps any string that has any characters at all to `Multicolor.orp`. The mapping transformation always returns the `to` value from the first expression matching the input value.
 
 ```json5
-
-
 // allmylightsrc.json
 
 {
