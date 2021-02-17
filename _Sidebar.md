@@ -1,0 +1,9 @@
+- [Home](https://github.com/sparten11740/allmylights/wiki)
+- Basic usage
+  - [Applying a color to Chroma devices](https://github.com/sparten11740/allmylights/wiki/Applying-a-color-to-Chroma-devices)
+  - [Applying a color to all but one device](https://github.com/sparten11740/allmylights/wiki/Applying-a-color-to-all-but-one-device)
+  - [Loading a profile](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile)
+- Advanced usage
+  - [Loading a profile mapped from a color](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-mapped-from-a-color)
+  - [Loading a profile & changing your background](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-&-changing-your-background)
+  - [Loading a profile derived through complex expression](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-derived-through-complex-expression)
