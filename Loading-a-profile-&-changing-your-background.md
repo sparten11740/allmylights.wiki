@@ -1,4 +1,4 @@
-This example shows the configuration for a simple setup in which an OpenRGB profile name (such as `Movie.orp`) is directly received
+This example shows the configuration for a setup in which an OpenRGB profile name (such as `Movie.orp`) is directly received
 via MQTT and consumed by an OpenRGB- and a Wallpaper sink.
 
 Note the `Mapping` transformation added to the `Transformations` of the Wallpaper sink. The received profile names are mapped to file names and the last expression returns the file name of a default wallpaper in case none of the other expressions matches.
