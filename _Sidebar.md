@@ -3,6 +3,7 @@
   - [Applying a color to Chroma devices](https://github.com/sparten11740/allmylights/wiki/Applying-a-color-to-Chroma-devices)
   - [Applying a color to all but one device](https://github.com/sparten11740/allmylights/wiki/Applying-a-color-to-all-but-one-device)
   - [Loading a profile](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile)
+  - [Receiving values from a password secured MQTT broker](https://github.com/sparten11740/allmylights/wiki/Receiving-values-from-a-secure-MQTT-broker)
 - Advanced usage
   - [Loading a profile mapped from a color](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-mapped-from-a-color)
   - [Loading a profile & changing your background](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-&-changing-your-background)
