@@ -16,6 +16,10 @@ Note that the Mqtt sink can be configured to publish to more than just one topic
       "Transformations": [
         {
           "Type": "Expression",
+          // this expression accesses the value returned by the OpenRGB source which is a dictionary keyed by device name
+          // Each value in this dictionary has a Colors property that holds the active Colors of the device - one per LED.
+          // The extension method ToCommaSeparatedRgbString transforms the color to a comma-separated RGB string
+          // Other extensions such as ToHexString or ToBgrDecimal could also be used
           "Expression": "value[\"Corsair H150i PRO RGB\"].Colors.Cast().First().ToCommaSeparatedRgbString()",
         }
       ]
