@@ -7,5 +7,6 @@
 - Advanced usage
   - [Loading a profile mapped from a color](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-mapped-from-a-color)
   - [Loading a profile & changing your background](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-&-changing-your-background)
+  - [Loading a profile & setting invidual backgrounds per monitor](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-&-setting-invidual-backgrounds-per-monitor)
   - [Loading a profile derived through complex expression](https://github.com/sparten11740/allmylights/wiki/Loading-a-profile-derived-through-complex-expression)
   - [Publishing from OpenRGB to MQTT](https://github.com/sparten11740/allmylights/wiki/Publishing-from-OpenRGB-to-MQTT)
